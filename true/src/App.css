@@ -1,0 +1,104 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+.n-button{
+ background-color: #70C05B;
+}
+.n-input{ 
+    border: 2px solid #70C05B;
+    padding-right:  50px;
+}
+.n-button{ 
+    height: 40px; 
+}
+.nn-input{ 
+     margin-left: -30px;
+}
+.n-text{
+    font-size: 13px;
+}
+.Header{
+    background-image: url(../public/img/mevalar.png);
+    background-position: center;
+    background-size: cover; 
+    height: 200px; 
+}
+.h-shadow{
+    background-color: white;
+    border: 1px solid rgb(235, 232, 232);
+    width: 272px;
+    height: 350px;
+}
+ 
+ .text-a{
+    font-size: 12px;
+ }
+ .text-but{
+    color: #70C05B;
+    width: 256px;
+    border: 2px solid #70C05B;
+ }
+ .text-but:active{
+    color: #FFFFFF;
+    width: 256px;
+    border: 2px solid #FF6633;
+    background-color: #FF6633;
+ }
+
+
+ .radiusi{
+    background: #FCD5BA;
+    width: 554px;
+    height: 200px;
+ }
+ .radiusiy{
+    background:  #E5FFDE;
+    width: 554px;
+    height: 200px;
+ }
+ .button{
+    background-color: #ebebeb;
+    color: grey;
+ }
+ .button:hover{
+    background-color: #70C05B;
+    color: white;
+ }
+ .imgluid{
+    width:100%;
+    height: 100%;
+ }
+.noutbook{
+ background-image: url(../public/img/u-1.png); 
+height: 162px;
+background-position: center;
+background-size: cover;
+}
+ .texts{
+    font-size: 14px;
+ } 
+.buttons{
+    background-color: #ebebeb;
+    color:#70C05B;
+ }
+ .buttons:hover{
+    background-color: #70C05B;
+    color: white;
+ }
+
+ .noutbooks{
+    background-image: url(../public/img/u-2.png); 
+    height: 162px;
+    background-position: center;
+    background-size: cover;
+ }
+ .noutbooktwo{
+    background-image: url(../public/img/u-3.png); 
+    height: 162px;
+    background-position: center;
+    background-size: cover;
+ }
